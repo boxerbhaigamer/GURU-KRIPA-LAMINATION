@@ -1,0 +1,92 @@
+╔══════════════════════════════════════════════════════════════╗
+║          PhoneStore E-Commerce - QUICK START GUIDE           ║
+╚══════════════════════════════════════════════════════════════╝
+
+📋 STEP 1: DATABASE SETUP
+─────────────────────────────────────────────────────────────────
+1. Open phpMyAdmin: http://localhost/phpmyadmin
+2. Click "Import" tab
+3. Choose file: database.sql (from project folder)
+4. Click "Go" button
+5. ✅ Database created successfully!
+
+🌐 STEP 2: ACCESS THE WEBSITE
+─────────────────────────────────────────────────────────────────
+User Website:  http://localhost/phone%20ecom
+Admin Panel:   http://localhost/phone%20ecom/admin
+
+🔐 STEP 3: LOGIN CREDENTIALS
+─────────────────────────────────────────────────────────────────
+ADMIN LOGIN:
+  Email:    admin@phonestore.com
+  Password: admin123
+
+USER ACCOUNT:
+  Register new account at: /auth/register.php
+
+✨ STEP 4: TEST THE FEATURES
+─────────────────────────────────────────────────────────────────
+USER PANEL:
+  ✓ Browse products
+  ✓ Add to cart
+  ✓ Checkout & place order
+  ✓ Book a repair
+  ✓ Track orders & repairs
+  ✓ Manage profile & addresses
+
+ADMIN PANEL:
+  ✓ View dashboard statistics
+  ✓ Add/Edit products
+  ✓ Manage orders
+  ✓ Handle repair requests
+  ✓ View users
+
+📁 PROJECT STRUCTURE
+─────────────────────────────────────────────────────────────────
+phone ecom/
+  ├── admin/           → Admin panel files
+  ├── account/         → User account pages
+  ├── auth/            → Login/Register
+  ├── config/          → Configuration files
+  ├── includes/        → Header/Footer
+  ├── uploads/         → Product images
+  ├── index.php        → Homepage
+  ├── products.php     → Product listing
+  ├── cart.php         → Shopping cart
+  ├── checkout.php     → Checkout page
+  └── database.sql     → Database schema
+
+⚙️ CONFIGURATION
+─────────────────────────────────────────────────────────────────
+If you placed the project in a different folder:
+  Edit: config/config.php
+  Update: define('SITE_URL', 'http://localhost/YOUR_FOLDER');
+
+🎯 NEXT STEPS
+─────────────────────────────────────────────────────────────────
+1. Login to admin panel
+2. Add products with images
+3. Test user registration
+4. Test complete shopping flow
+5. Test repair booking
+6. Customize as needed
+
+📚 DOCUMENTATION
+─────────────────────────────────────────────────────────────────
+  README.md       → Full feature documentation
+  SETUP_GUIDE.md  → Detailed setup instructions
+
+⚠️ IMPORTANT SECURITY NOTE
+─────────────────────────────────────────────────────────────────
+Before going live:
+  • Change admin password
+  • Update SITE_URL to your domain
+  • Enable HTTPS
+  • Configure payment gateway
+  • Setup email notifications
+
+🎉 YOU'RE ALL SET!
+─────────────────────────────────────────────────────────────────
+Visit: http://localhost/phone%20ecom
+
+Need help? Check SETUP_GUIDE.md for detailed instructions.

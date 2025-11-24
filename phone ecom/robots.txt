@@ -1,0 +1,22 @@
+# Robots.txt for GURU KRIPA LAMINATION
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /ajax/
+Disallow: /auth/
+Disallow: /account/
+Disallow: /uploads/temp/
+Disallow: /migrations/
+Disallow: *.sql$
+Disallow: /setup-admin.php
+Disallow: /test-admin.php
+
+# Allow access to assets
+Allow: /assets/
+Allow: /uploads/products/
+Allow: /uploads/banners/
+
+# Sitemap location
+Sitemap: http://localhost/phone%20ecom/sitemap.xml
